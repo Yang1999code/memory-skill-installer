@@ -1,0 +1,5 @@
+
+# 记忆
+- **记忆** (`~/.claude/skills/记忆/SKILL.md`) - 会话记忆系统。Trigger: `/记忆` 或 `/记忆总结`
+When the user types `/记忆`, invoke the Skill tool with `skill: "记忆"` before doing anything else.
+When the user types `/记忆总结`, invoke the Skill tool with `skill: "记忆"` before doing anything else.
